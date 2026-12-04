@@ -117,3 +117,36 @@ footer p { margin: 0 0 6px; max-width: none; }
 .item .result { margin: 2px 0 0; }
 .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; max-width: 48rem; }
 .skills li { background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 4px 10px; font-size: 16px; }
+
+/* "My work" dropdown */
+details.menu { position: relative; }
+details.menu summary { list-style: none; cursor: pointer; color: #cfe3f1; font-size: 16px; padding: 6px 0; border-bottom: 2px solid transparent; }
+details.menu summary::-webkit-details-marker { display: none; }
+details.menu summary::after { content: " \25BE"; font-size: 13px; }
+details.menu summary:hover, details.menu[open] summary { color: #fff; }
+details.menu summary.current { color: #fff; border-bottom-color: var(--blue-bright); }
+.menu-list { position: absolute; right: 0; top: calc(100% + 8px); background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px rgba(2, 32, 67, .18); padding: 6px; min-width: 15rem; z-index: 10; display: grid; }
+.menu-list a { color: var(--ink); padding: 10px 12px; border-radius: 6px; border-bottom: 0; font-size: 16px; }
+.menu-list a:hover { background: var(--pale); color: var(--navy); }
+.menu-list a[aria-current="page"] { background: var(--pale); color: var(--navy); font-weight: 700; }
+@media (max-width: 600px) {
+  .menu-list { position: static; box-shadow: none; margin-top: 6px; }
+}
+
+/* Community resources page: its own warmer palette */
+body.community {
+  --navy: #3d1f47;
+  --blue: #8a3f8f;
+  --blue-bright: #e08a5a;
+  --pale: #f7eef3;
+  --soft: #fbf7f2;
+  --line: #eadbe3;
+}
+body.community .top { background: var(--navy); }
+body.community nav a, body.community details.menu summary { color: #ecdcef; }
+body.community footer { background: var(--navy); color: #ecdcef; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 16px; margin-top: 18px; max-width: 52rem; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+.card h3 { margin-bottom: 6px; }
+.card p { font-size: 17px; margin: 0; }
+.soon { display: inline-block; font-size: 15px; background: var(--pale); color: var(--navy); border-radius: 4px; padding: 2px 8px; margin-top: 8px; }

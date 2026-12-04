@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community Resources | Jessica Elston</title>
+<meta name="description" content="Sliding-scale help and community resources from Jessica Elston: budgets, paperwork, home automation, and AI that works with how your brain works.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="community">
+
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="index.html">Jessica Elston</a>
+    <nav aria-label="Main">
+      <a href="index.html">About</a>
+      <a href="small-business.html">Small business</a>
+      <details class="menu">
+        <summary class="current">My work</summary>
+        <div class="menu-list">
+          <a href="campaigns.html">Campaigns and advocacy</a>
+          <a href="workday.html">HRIS and Workday</a>
+          <a href="research.html">Data research</a>
+          <a href="community.html" aria-current="page">Community resources</a>
+        </div>
+      </details>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="intro">
+  <div class="wrap">
+    <h1>Community resources</h1>
+    <p>Not everything I do is business. This is where I share resources and offer help to people in my community, at a rate that works for you, me, and our community. Some of my time is donated.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Ways I can help</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Personal budgets</h3>
+        <p>Building a budget that fits your real life, and a simple way to keep it going.</p>
+      </div>
+      <div class="card">
+        <h3>Confusing paperwork</h3>
+        <p>Insurance, benefits, or legal forms. I'll help you read it, organize it, and figure out what questions to ask.</p>
+      </div>
+      <div class="card">
+        <h3>Home automation</h3>
+        <p>Reminders, routines, and small setups that take some of the mental load off running a household.</p>
+      </div>
+      <div class="card">
+        <h3>AI that works with your brain</h3>
+        <p>Setting up AI tools that support neurodivergent minds: planning, task breakdown, reminders, and getting started when starting is the hard part.</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:18px">I'm not a lawyer, financial advisor, or licensed insurance agent. I help you understand and organize. For legal or financial advice, I'll point you to someone who can give it.</p>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>Neurodivergent resources</h2>
+    <p>I'm building a collection of tools and guides for neurodivergent folks and the people who love them. Check back soon.</p>
+    <span class="soon">Coming soon</span>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Mutual aid</h2>
+    <p>I'll share mutual aid projects and local resources here as they come together.</p>
+    <span class="soon">Coming soon</span>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <p><strong>Need a hand?</strong> <a href="https://forms.gle/YSK3C9eLk4CN3kz4A">Send me a note</a></p>
+    <p>Spokane, Washington · <a href="https://www.linkedin.com/in/jnelston/">LinkedIn</a></p>
+  </div>
+</footer>
+
+<script>
+{ const m=document.querySelector('details.menu');
+  document.addEventListener('click',e=>{ if(m&&m.open&&!m.contains(e.target)) m.open=false; });
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&m) m.open=false; }); }
+</script>
+</body>
+</html>

@@ -15,9 +15,15 @@
     <nav aria-label="Main">
       <a href="index.html">About</a>
       <a href="small-business.html">Small business</a>
-      <a href="campaigns.html">Campaigns and advocacy</a>
-      <a href="workday.html">HRIS and Workday</a>
-      <a href="research.html" aria-current="page">Data research</a>
+      <details class="menu">
+        <summary class="current">My work</summary>
+        <div class="menu-list">
+          <a href="campaigns.html">Campaigns and advocacy</a>
+          <a href="workday.html">HRIS and Workday</a>
+          <a href="research.html" aria-current="page">Data research</a>
+          <a href="community.html">Community resources</a>
+        </div>
+      </details>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -86,5 +92,10 @@
   </div>
 </footer>
 
+<script>
+{ const m=document.querySelector('details.menu');
+  document.addEventListener('click',e=>{ if(m&&m.open&&!m.contains(e.target)) m.open=false; });
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&m) m.open=false; }); }
+</script>
 </body>
 </html>
